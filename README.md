@@ -15,4 +15,4 @@ python -m unittest test_calculator.py
 ```
 
 Este repo es un sandbox para aprender el flujo de trabajo de Git y GitHub,
-y no tiene ningun objetivo mas alla de eso.
+y no tiene ningún objetivo más allá de eso.
